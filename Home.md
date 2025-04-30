@@ -31,4 +31,5 @@ https://cdn.openai.com/deep-research-system-card.pdf
 * System Prompt Tuning.
 * System Prompt building with user interactions and rephrasing.
 * Building a prompt/agent hub.
+* Agentic Models
 
