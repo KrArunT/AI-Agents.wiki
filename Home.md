@@ -11,6 +11,9 @@ https://github.com/browser-use/browser-use/tree/main
 ## Deep Research Models:
 https://cdn.openai.com/deep-research-system-card.pdf
 
+* Base Tools
+  - Code Execution (Python/Shell)
+  - Web Brower 
 * Open Deep Research Agents.
 * RAG.
 * Best Chunking strategies for RAGs.
